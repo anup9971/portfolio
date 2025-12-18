@@ -1,6 +1,6 @@
 export default function WhoWeAre() {
   return (
-    <section className="bg-white" id="whoweare">
+    <section className="bg-[#e4e8da]" id="whoweare">
       <div className="max-w-7xl mx-auto px-4 ">
 
         <h2 className="text-2xl font-semibold text-gray-900 mb-10">

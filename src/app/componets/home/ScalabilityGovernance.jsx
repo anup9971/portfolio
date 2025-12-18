@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function ScalabilityGovernance() {
   return (
-    <section id="Scalability" className="bg-white border-t border-gray-200">
+    <section id="Scalability" className="bg-[#e4e8da] border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 py-14">
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -11,12 +11,12 @@ export default function ScalabilityGovernance() {
          
 
 <div className="lg:col-span-5 flex items-center justify-center">
-  <div className="relative aspect-[4/3] w-full rounded-xl border border-gray-200 bg-gray-50 overflow-hidden">
+  <div className="relative group aspect-[4/3] w-full rounded-xl border border-gray-200 bg-[#e4e8da] overflow-hidden">
     <Image
       src="/scalability.webp" // replace with your actual image path
       alt="Scalability Diagram"
       fill
-      className="object-cover"
+      className="object-cover transition-transform duration-500 group-hover:scale-[1.04] "
     />
   </div>
 </div>

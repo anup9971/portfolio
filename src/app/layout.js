@@ -15,9 +15,13 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Perfect Global Consultancy || Portfolio",
-  description: "PERFECT GLOBAL CONSULTANCY ",
+  description: "Perfect Global Consultancy Portfolio",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
 };
-
 export default function RootLayout({ children }) {
   return (
     <html lang="en">

@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function PortfolioHero() {
   return (
-    <section className="bg-white" id="portfolio">
+    <section className="bg-[#e4e8da]" id="portfolio">
       <div className="max-w-7xl mx-auto px-4 ">
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center py-16 lg:py-24">
@@ -26,16 +26,31 @@ export default function PortfolioHero() {
           </div>
 
           {/* Right Visual / Placeholder */}
-          <div className="relative">
-      <div className="aspect-[4/2] rounded-2xl border border-gray-200 bg-gray-50 flex items-center justify-center overflow-hidden">
+          {/* <div className="relative">
+      <div className="aspect-[4/2] rounded-2xl border border-gray-200 bg-[#e4e8da] flex items-center justify-center overflow-hidden">
         <Image
           src="/hero.webp" // replace with your image path
           alt="Descriptive Alt Text"
           fill // makes image fill the parent container
-          className="object-cover rounded-xl"
+          className="object-cover transition-transform duration-500 group-hover:scale-[1.04] rounded-xl"
         />
       </div>
-    </div>
+           </div> */}
+           <div className="relative group">
+  <div className="aspect-[4/2] rounded-2xl border border-gray-200 bg-[#e4e8da] overflow-hidden transition-all duration-300 group-hover:shadow-lg">
+    
+    <Image
+      src="/hero.webp"
+      alt="Perfect Global Consultancy Hero"
+      fill
+      className="object-cover rounded-xl transition-transform duration-500 group-hover:scale-[1.04]"
+    />
+
+    {/* Subtle Overlay */}
+    <div className="absolute inset-0 bg-black/0 transition-all duration-300 group-hover:bg-black/5" />
+
+  </div>
+</div>
 
         </div>
       </div>

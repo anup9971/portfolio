@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function GbpEnablement() {
   return (
-    <section  id="GBPE" className="bg-white border-t border-gray-200">
+    <section  id="GBPE" className="bg-[#e4e8da] border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 py-14">
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -10,8 +10,8 @@ export default function GbpEnablement() {
           {/* Left: Image / Placeholder */}
          
 
-<div className="lg:col-span-5 flex items-center justify-center">
-  <div className="relative aspect-[4/3] w-full rounded-xl border border-gray-200 bg-gray-50 overflow-hidden">
+{/* <div className="lg:col-span-5 flex items-center justify-center">
+  <div className="relative aspect-[4/3] w-full rounded-xl border border-gray-200 bg-[#e4e8da] overflow-hidden">
     <Image
       src="/gbpe.webp" // replace with your actual image path
       alt="GBP Before / After"
@@ -19,7 +19,23 @@ export default function GbpEnablement() {
       className="object-cover"
     />
   </div>
+</div> */}
+<div className="lg:col-span-5 flex items-center justify-center">
+  <div className="relative group aspect-[4/3] w-full rounded-xl border border-gray-200 bg-[#e4e8da] overflow-hidden transition-all duration-300 hover:shadow-lg">
+    
+    <Image
+      src="/gbpe.webp"
+      alt="Google Business Profile Before and After"
+      fill
+      className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+    />
+
+    {/* Subtle overlay */}
+    <div className="absolute inset-0 bg-black/0 transition-all duration-300 group-hover:bg-black/5" />
+
+  </div>
 </div>
+
 
 
           {/* Right: Text Content */}

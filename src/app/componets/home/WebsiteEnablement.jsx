@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function WebsiteEnablement() {
   return (
-    <section id="Website" className="bg-white border-t border-gray-200">
+    <section id="Website" className="bg-[#e4e8da] border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 py-14">
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -42,14 +42,29 @@ export default function WebsiteEnablement() {
   </h3>
 
   {/* Desktop Website Image */}
-  <div className="relative aspect-[16/10] w-full rounded-xl border border-gray-200 bg-gray-50 overflow-hidden">
+  {/* <div className="relative aspect-[16/10] w-full rounded-xl border border-gray-200 bg-[#e4e8da] overflow-hidden">
     <Image
       src="/website.webp" // replace with your actual image path
       alt="Desktop Website View"
       fill
       className="object-cover"
     />
-  </div>
+  </div> */}
+
+  
+<div className="relative group aspect-[16/10] w-full rounded-xl border border-gray-200 bg-[#e4e8da] overflow-hidden transition-all duration-300 hover:shadow-lg">
+  
+  <Image
+    src="/website.webp"
+    alt="Desktop Website View"
+    fill
+    className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+  />
+
+  {/* Subtle overlay */}
+  <div className="absolute inset-0 bg-black/0 transition-all duration-300 group-hover:bg-black/5" />
+
+</div>
 </div>
         </div>
 

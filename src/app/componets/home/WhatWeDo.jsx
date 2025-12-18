@@ -1,6 +1,6 @@
 export default function WhatWeDo() {
   return (
-    <section id="WhatWeDo" className="bg-white border-t border-gray-200">
+    <section id="WhatWeDo" className="bg-[#e4e8da] border-t border-gray-200">
       <div className="max-w-7xl mx-auto px-4 py-10">
 
         <h2 className="text-2xl font-semibold text-gray-900 mb-10">

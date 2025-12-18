@@ -36,7 +36,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <header className="sticky top-0 z-50 bg-[#e4e8da] border-b shadow-sm border-gray-200">
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
 
@@ -97,7 +97,7 @@ export default function Navbar() {
           open ? "max-h-[calc(100vh-4rem)] border-t border-gray-200" : "max-h-0"
         }`}
       >
-        <nav className="px-4 py-4 space-y-2 bg-white overflow-y-auto max-h-[calc(100vh-4rem)]">
+        <nav className="px-4 py-4 space-y-2 bg-[#e4e8da] overflow-y-auto max-h-[calc(100vh-4rem)]">
           {navLinks.map((link) =>
             link.href.startsWith("#") ? (
               <a
