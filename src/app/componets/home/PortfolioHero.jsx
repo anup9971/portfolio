@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function PortfolioHero() {
   return (
     <section className="bg-white" id="portfolio">
-      <div className="max-w-7xl mx-auto ">
+      <div className="max-w-7xl mx-auto px-4 ">
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center py-16 lg:py-24">
 

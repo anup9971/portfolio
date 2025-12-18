@@ -47,7 +47,7 @@ export default function Navbar() {
             title="Perfect Global Consultancy Portfolio"
           >
             <img
-              src="/logo7.webp" // replace with your logo path
+              src="/logO7.webp" // replace with your logo path
               alt="PGC Logo"
               className="h-8 w-auto inline-block mr-2"
             />
